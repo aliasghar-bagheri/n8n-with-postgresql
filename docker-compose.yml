@@ -52,7 +52,6 @@ services:
 
     networks:
       - n8n-network
-      - traefik-public
 
 volumes:
   n8n_data:
@@ -61,7 +60,5 @@ volumes:
     name: n8n_postgres_data
 
 networks:
-  traefik-public:
-    external: true
   n8n-network:
     driver: bridge
